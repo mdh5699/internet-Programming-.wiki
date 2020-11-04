@@ -8,3 +8,5 @@ After I finished all that I began an my website for thing I did was the <title> 
 Then I validated the name, address , city name, phone, or email.
 
 Then I got down to the name labels which where user id, password, confirm, name , and email id. I had to move the php connect inside the <body> with the labels and stuff. Last thing I did on the sin up form was the button to register.  
+
+I also did the login part as well and I had to validate both.
