@@ -1,4 +1,5 @@
 Assignment 3 was about developing a dynamic webpage using javascripts signup form, data display from the database. We also had to find a free host to host our website. After that we had to create a sing up form that validation options and also login in option. The data had to be writing in php. First thing I did was the sing-up validation form. I started it by connecting the php with the mysql.
+http://localhost/myproject/Signupvalidate.php
 
 Then I created me a host account with 000webhost.com. While creating the webhost page I had to make a database account from inside the website. After I did that I had to link the host account with my php file. I did this adding the the server name, username, password, and database name. 
 
