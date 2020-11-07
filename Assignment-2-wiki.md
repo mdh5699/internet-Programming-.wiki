@@ -1,13 +1,7 @@
-The code to my project is below this assignment was about creating a code that allows people to register for your website.
-http://localhost/myproject/categories_with_childs.php
-
-First thing I did was link the mysql with the php . Then I created create the labels for the Username, Email, and Password for the Register website. I also did a label for retyping the password and the email. I did this by coding <label>Username</label>,<label>Email</label>,<label>Retype Email</label>, <label>Password</label>, <label>Retype Password</label> I also started <div class= "form-element"> for each. I finished each one of them up with <input type="" name="" required /> for each respectively. https://github.com/mdh5699/internet-Programming-/blob/master/Assignment%202/Documentation/Screenshot%20(27).png
-https://github.com/mdh5699/internet-Programming-/blob/master/Assignment%202/Documentation/2020-10-19%20(1).png
-https://github.com/mdh5699/internet-Programming-/blob/master/Assignment%202/Documentation/Screenshot%20(28).png
-After that I made the code for the registration button(<button type="submit" name="register" value="register">Register</button>)
-https://github.com/mdh5699/internet-Programming-/blob/master/Assignment%202/Documentation/2020-10-19%20(1).png
-I tried to add a prove that your not a robot technique but it kept messing up.
-https://github.com/mdh5699/internet-Programming-/blob/master/Assignment%202/Documentation/Screenshot%20(29).png
-I finished it off by changing the background grey.
-https://github.com/mdh5699/internet-Programming-/blob/master/Assignment%202/Documentation/2020-10-19.png
+Assignment 2 is creating a dynamic website using php and mysql both respectfully.
+First thing I did was get started by downloading the Xampp apacher server to my laptop like you told us in class. The Xampp server is used to run the php from my computer. I created a database to run it and then I connectedmy register.php, login.php, and index.php. I had to make sure that everything was avalidated.I wanted everyone had their unique email and username that they signed up with. I also a style.css too. I made the passwords encrypted so that no one could try to steal or get  in to anyone's account without their permission or don't supposed to be on our website. The to my website will be at the top and the code can be found in the source code.
+My System Requirements - Xampp and Web browser
+Environmental Requirements - Windows
+Results - created a dynamic website
+Conclusion - created a dynamic website
 
