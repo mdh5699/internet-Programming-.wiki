@@ -37,7 +37,7 @@ Project tags that I used: <DOCTYPE HTML> this should always be the first tag no 
 `</ul>` ending of the unordered list tag
 `<input>` where the user could into data and it is the most important of the elements
 Methodology - I used HTML and CSS for the tools. Data we used for the project was basic info about the 3 topics( social injustice, racism, and black lives matter). System requirements was of course a web browser and a host site that you could upload your website too so that it can be live.
-Results - here is some pictures of our cite and the codes could be found in the source code
+Results - check documentation for some of e screenshots some pictures of our cite and the codes could be found in the source code 
 Conclusion - A live functional website has been created
 References -  https://www.manhattan-institute.org/why-does-racial-inequality-persist , https://wurzweiler-online.yu.edu/blog/2020-biggest-social-justice-issues  https://blacklivesmatter.com/ , https://www.marieclaire.com/culture/a32823549/black-lives-matter-quotes 
 
