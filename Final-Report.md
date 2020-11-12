@@ -1,0 +1,1 @@
+The purpose of this project was to bring more awareness to social injustice, racism, and black lives matters. Plus I wanted to give my classmate as well as you information on each topic. My project is a website that consists of 5 to 6 pages that was created by using HTML and CSS.
